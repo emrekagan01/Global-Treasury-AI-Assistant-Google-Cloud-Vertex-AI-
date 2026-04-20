@@ -1,0 +1,8 @@
+{
+  "name": "Automated Policy Ingestion",
+  "nodes": [
+    { "type": "n8n-nodes-base.webhook", "name": "Document Webhook" },
+    { "type": "n8n-nodes-base.googleCloudStorage", "name": "GCS Upload" }
+  ],
+  "description": "Automatically syncs incoming files to Google Cloud Storage."
+}

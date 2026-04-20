@@ -1,0 +1,6 @@
+Account_ID,Region,Bank_Name,Balance_USD,Risk_Level,Last_Updated
+ACC-001,Europe,Deutsche Bank,1500000,Low,2023-10-25
+ACC-002,Europe,BNP Paribas,850000,Low,2023-10-25
+ACC-003,North America,JPMorgan,5200000,Low,2023-10-25
+ACC-004,Asia,HSBC,300000,Medium,2023-10-25
+ACC-005,South America,Banco do Brasil,150000,High,2023-10-25
